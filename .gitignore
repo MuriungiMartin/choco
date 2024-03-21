@@ -5,7 +5,6 @@ code_drop
 [Bb]in
 obj
 src/packages
-/.vscode/**
 !/.vscode/settings.json
 .vs
 
@@ -54,3 +53,5 @@ tools/**
 BuildArtifacts/
 code_drop/
 src/chocolatey.install/assets/Install.ps1
+config.bat
+node_modules
